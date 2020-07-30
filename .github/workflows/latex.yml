@@ -19,9 +19,10 @@ jobs:
           path: cv.pdf
       - name: Commit to the pull request
         run: |
-          git config --global user.name 'autoblack'
+          git config --global user.name 'latex builder'
           git config --global user.email 'areed145@users.noreply.github.com'
           git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/$GITHUB_REPOSITORY
           git checkout $GITHUB_HEAD_REF
+          git add cv.pdf
           git commit -am "fixup: Format Python code with Black"
           git push
