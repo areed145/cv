@@ -46,16 +46,25 @@
 % Custom commands
 \newcommand{\resumeItem}[2]{
   \item\small{
-    \textbf{#1}{: #2 \vspace{-2pt}}
+%    \textbf{#1}{: #2 \vspace{-2pt}}
+    {#2 \vspace{-3pt}}
   }
 }
+
+% \newcommand{\resumeSubheading}[4]{
+%   \vspace{-1pt}\item
+%     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+%       \textbf{#1} & #2 \\
+%       \textit{\small#3} & \textit{\small #4} \\
+%     \end{tabular*}\vspace{-5pt}
+% }
 
 \newcommand{\resumeSubheading}[4]{
   \vspace{-1pt}\item
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
       \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-5pt}
+    \end{tabular*}\vspace{-1pt}
 }
 
 \newcommand{\resumeSubSubheading}[2]{
@@ -64,7 +73,7 @@
     \end{tabular*}\vspace{-5pt}
 }
 
-\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-5pt}}
 
 \renewcommand{\labelitemii}{$\circ$}
 
@@ -101,97 +110,184 @@
 
     \resumeSubheading
       {Chevron}{Houston, TX}
-      {Data Scientist}{Jan 2020 - Present}
+      {Data Scientist - Facilities \& Operations Support Center}{Jan 2020 - Present}
       \resumeItemListStart
-        \resumeItem{Tensorflow}
-          {TensorFlow is an open source software library for numerical computation using data flow graphs; primarily used for training deep learning models. Worked on APIs and performance for training models on Tensor Processing Units (TPU).}
-        \resumeItem{Apache Beam}
-          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines, as well as a set of language-specific SDKs for constructing pipelines and runners.}
+        \resumeItem{}
+          {}
       \resumeItemListEnd
 
     \resumeSubSubheading
-      {Data Scientist}{Jun 2018 - Dec 2019}
+      {Data Scientist - Emerging Technologies}{Jun 2018 - Dec 2019}
       \resumeItemListStart
-        \resumeItem{Apache Beam}
-          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+        \resumeItem{}
+          {}
       \resumeItemListEnd
-    \resumeSubHeadingListEnd
 
     \resumeSubSubheading
-      {Reservoir Engineer}{Jan 2017 - Jun 2018}
+      {Reservoir Engineer - Kern River Oil Field}{Jan 2017 - Jun 2018}
       \resumeItemListStart
-        \resumeItem{Apache Beam}
-          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+        \resumeItem{}
+          {Forecasted, matured 25-pattern, 159-well steamflood development project (\$27.2MM capital budget)}
+        \resumeItem{}
+          {Proposed, coded Python tool using flow equations, geologic models, and production data to train neural network for location production prediction}
+        \resumeItem{}
+          {Proposed, executed 10 new wells to validate production prediction tool (\$3.9MM capital budget)}
+        \resumeItem{}
+          {Built custom software to help identify and rank future oil production opportunities and communicate standardized performance metrics}
+        \resumeItem{}
+          {Support future business plan scenarios with high-level project oil and spend forecasts}
       \resumeItemListEnd
-    \resumeSubHeadingListEnd
+      
+    \resumeSubSubheading
+      {Reservoir Engineer - Cymric Oil Field}{Aug 2013 - Dec 2017}
+      \resumeItemListStart
+        \resumeItem{}
+          {Conducted internal reviews of steamflood projects, executed steam injection changes (~\$5.4MM/yr OPEX savings)}
+        \resumeItem{}
+          {Monitored, oversaw, optimized steam distribution systems (~\$50MM/yr OPEX budget)}
+        \resumeItem{}
+          {Ground-up injection design of five steamflood projects (14K BSPD, 1.4K BOPD, \$4MM capital budget)}
+        \resumeItem{}
+          {Proposed, designed, executed projects fixing non-optimal injection in existing wells (~\$600K/yr OPEX savings)}
+        \resumeItem{}
+          {Identified and implemented various process improvements (~\$10.7MM total benefit)}
+        \resumeItem{}
+          {Supported other engineering functions by creating and maintaining forecasts used to size future facilities}
+        \resumeItem{}
+          {Facilitated weekly meetings aligning stakeholders in thermal, plants, and subsurface around optimal use of plant and system capacities}
+      \resumeItemListEnd
 
     \resumeSubSubheading
-      {Reservoir Engineer}{Aug 2011 - Jul 2013}
+      {Production Engineer - San Ardo Oil Field}{Aug 2011 - Jul 2013}
       \resumeItemListStart
-        \resumeItem
-          {Designed and executed workovers on 65 development wells (\$22 mil capital budget)}
-      \resumeItemListEnd
-    \resumeSubHeadingListEnd
-
-    \resumeSubheading
-      {Coursera}{Mountain View, CA}
-      {Senior Software Engineer}{Jan 2014 - Oct 2016}
-      \resumeItemListStart
-        \resumeItem{Notifications}
-          {Service for sending email, push and in-app notifications. Involved in features such as delivery time optimization, tracking, queuing and A/B testing. Built an internal app to run batch campaigns for marketing etc.}
-        \resumeItem{Nostos}
-          {Bulk data processing and injection service from Hadoop to Cassandra and provides a thin REST layer on top for serving offline computed data online.}
-        \resumeItem{Workflows}
-          {Dataduct an open source workflow framework to create and manage data pipelines leveraging reusables patterns to expedite developer productivity.}
-        \resumeItem{Data Collection}
-          {Designed the internal survey and crowd sourcing platform which allowed for creating various tasks for crowd sourcing or embedding surveys across the Coursera platform.}
-        \resumeItem{Dev Environment}
-          {Analytics environment based on docker and AWS, standardized the python and R dependencies. Wrote the core libraries that are shared by all data scientists.}
-        \resumeItem{Data Warehousing}
-          {Setup, schema design and management of Amazon Redshift. Built an internal app for access to the data using a web interface. Dataduct integration for daily ETL injection into Redshift.}
-        \resumeItem{Recommendations}
-          {Core service for all recommendation systems at Coursera, currently used on the homepage and throughout the content discovery process. Worked on both offline training and online serving.}
-        \resumeItem{Content Discovery}
-          {Improved content discovery by building a new onboarding experience on coursera. Using this to personalize the search and browse experience. Also worked on ranking and indexing improvements.}
-        \resumeItem{Course Dashboards}
-          {Instructor dashboards and learner surveying tools, which helped instructors run their class better by providing data on Assignments and Learner Activity.}
+        \resumeItem{}
+          {Designed and executed workovers on 65 development wells (\$22MM capital budget)}
+        \resumeItem{}
+          {Identified, evaluated, designed, executed 30 remedial workovers (\$16MM capital budget)}
+        \resumeItem{}
+          {Evaluated 124 existing wells for sidetrack potential as part of new development (\$3 mil capital budget)}
+        \resumeItem{}
+          {Identified and implemented various process improvements (~\$3MM total benefit)}
+        \resumeItem{}
+          {Coded custom tools to “manage by exception”, recognizing well issues, helping cut engineer response in half}
+        \resumeItem{}
+          {Assisted other assets by sharing well-work performance evaluation tool, enabling optimizations (~\$1MM benefit)}
+        \resumeItem{}
+          {Prioritized drilling, operations, and construction groups schedules to maximize economics while minimizing hazards and conflicts}
       \resumeItemListEnd
 
     \resumeSubheading
-      {Lucena Research}{Atlanta, GA}
-      {Data Scientist}{Summer 2012 and 2013}
+      {Platt Sparks \& Associates Consulting Petroleum Engineers, Inc}{Austin, TX}
+      {Petroleum Engineer Intern}{Oct 2010 - Jul 2011}
       \resumeItemListStart
-        \resumeItem{Portfolio Management}
-          {Created models for portfolio hedging,  portfolio optimization and price forecasting. Also creating a strategy backtesting engine used for simulating and backtesting strategies.}
-        \resumeItem{QuantDesk}
-          {Python backend for a web application used by hedge fund managers for portfolio management.}
+        \resumeItem{}
+          {Compile production and event logs for gas processing facilities}
+        \resumeItem{}
+          {Research historical industry standards}
+        \resumeItem{}
+          {Estimate permeability using fracture data to evaluate against regulatory criteria for tight well designation}
+        \resumeItem{}
+          {Package new tight well designation applications for client to submit state regulators for tax credit}
+        \resumeItem{}
+          {Used production data provided as legal evidence with historical weather data to create pipeline throughput model}
       \resumeItemListEnd
 
     \resumeSubheading
-      {Georgia Institute of Technology}{Atlanta, GA}
-      {Research and Teaching Assistant}{Jan 2012 - Dec 2013}
+      {Netherland Sewell \& Associates, Inc}{Dallas, TX}
+      {Reservoir Engineer Intern}{May 2010 - Aug 2010}
       \resumeItemListStart
-        \resumeItem{Research Assistant - Machine Learning}
-          {Research on machine learning for portfolio hedging and replication algorithms. Modeling low-risk \& continuous-return strategies. Developed the python library QSTK.}
-        \resumeItem{Teaching Assistant - Computational Investing}
-          {The online course on Coursera, had more than 100,000 students enrolled. It was featured on the 11 Alive News and the Atlanta Journal Constitution. Involved in creating assignment, exams and conducting recitation sessions. Also taught the on-campus version of the course.}
+        \resumeItem{}
+          {Utilized IHS and public data to locate and compile historical production data for 100000+ wells in the U.S.}
+        \resumeItem{}
+          {Modified in-house software / workflows to perform bulk decline curve analysis, manually refining high value leases}
+        \resumeItem{}
+          {Analyzed drilling permits to estimate future lease activity}
+        \resumeItem{}
+          {Used type curve analysis to estimate reserves for future wells in the Cotton Valley and Bossier Shale}
+        \resumeItem{}
+          {Performed Monte Carlo analysis to assess probabilistic reserves}
+        \resumeItem{}
+          {Data used to support financial forecasts and reserves audits for one the firm’s largest royalty-fund client in 1/3 the typical time}
       \resumeItemListEnd
 
+    \resumeSubheading
+      {Hungarian Horizons Energy}{Budapest, Hungary}
+      {Drilling Engineer Intern - Basin}{Jun 2009 - Aug 2009}
+      \resumeItemListStart
+        \resumeItem{}
+          {Shadowed drilling supervisor for two successful gas well completions in southeastern Hungary}
+        \resumeItem{}
+          {Developed cost estimates for various drilling scenarios}
+        \resumeItem{}
+          {Evaluated various production facility options}
+        \resumeItem{}
+          {Evaluated market alternatives for the sale of condensate and gas}
+        \resumeItem{}
+          {Created a model to rank new well candidates based on geologic probability of success and license expiration}
+        \resumeItem{}
+          {Created pipe tally spreadsheet for rack location and ideal casing order based on depth, centralizer, and collar considerations}
+        \resumeItem{}
+          {Calculated weights for various bottom hole assemblies for placement in drilling plans}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Aspect Abundant Shale}{Fort Worth, Texas}
+      {Production Engineer Intern - Barnett Shale}{May 2008 - Aug 2008}
+      \resumeItemListStart
+        \resumeItem{}
+          {Sized, collected bids for, and ordered compressors adding 260 Mcf/d to 3 Barnett Shale wells}
+        \resumeItem{}
+        {Designed and optimized 14 miles of pipeline}
+        \resumeItem{}
+        {Assisted pumper in troubleshooting off-line wells}
+        \resumeItem{}
+        {Evaluated multiple configurations for gathering lines for ten new wells to minimize pressure drop and costs}
+        \resumeItem{}
+        {Developed reusable pipeline cost model based on length, crossings, and variable material costs}
+        \resumeItem{}
+        {Brought compressors and wells into city and state noise, environmental, and safety compliance}
+    \resumeItemListEnd
+        
+    \resumeSubheading
+      {Belize Natural Energy}{San Ignacio, Belize}
+      {Petroleum / Facilities Engineer Intern - Spanish Lookout Oil Field}{Jun 2007 - Aug 2007}
+      \resumeItemListStart
+        \resumeItem{}
+        {Reviewed and optimized plans for a 3-phase pipeline connecting 5 wells to a central processing facility}
+        \resumeItem{}
+        {Designed a concrete pad and floating trip system for a water injection well}
+        \resumeItem{}
+        {Cut and ran seismic lines through the jungles of Belize and Guatemala}
+        \resumeItem{}
+        {Compiled MSDS binders for drilling and production chemicals}
+        \resumeItem{}
+        {Led the installation of a diesel topping plant}
+        \resumeItem{}
+        {Prepared cores for geologists}
+    \resumeItemListEnd
+        
+    \resumeSubheading
+      {University of Texas at Austin}{Austin, TX}
+      {Undergraduate Research Assistant}{Jan 2007 - Jun 2007}
+      \resumeItemListStart
+        \resumeItem{}
+        {Part of FASTRAC student satellite team sponsored by the Air Force Research Laboratory testing on-orbit real-time GPS relative navigation solution via real-time crosslink data exchange, real-time attitude determination using a single frequency, C/A-code, reprogrammable GPS receiver, and Micro-discharge plasma thruster technologies.}
+    \resumeItemListEnd
   \resumeSubHeadingListEnd
 
 
 %-----------PROJECTS-----------------
-\section{Projects}
-  \resumeSubHeadingListStart
-    \resumeSubItem{QuantSoftware Toolkit}
-      {Open source python library for financial data analysis and machine learning for finance.}
-    \resumeSubItem{Github Visualization}
-      {Data Visualization of Git Log data using D3 to analyze project trends over time.}
-    \resumeSubItem{Recommendation System}
-      {Music and Movie recommender systems using collaborative filtering on public datasets.}
-    \resumeSubItem{Mac Setup}
-      {Book that gives step by step instructions on setting up developer environment on Mac OS.}
-  \resumeSubHeadingListEnd
+% \section{Projects}
+%   \resumeSubHeadingListStart
+%     \resumeSubItem{QuantSoftware Toolkit}
+%       {Open source python library for financial data analysis and machine learning for finance.}
+%     \resumeSubItem{Github Visualization}
+%       {Data Visualization of Git Log data using D3 to analyze project trends over time.}
+%     \resumeSubItem{Recommendation System}
+%       {Music and Movie recommender systems using collaborative filtering on public datasets.}
+%     \resumeSubItem{Mac Setup}
+%       {Book that gives step by step instructions on setting up developer environment on Mac OS.}
+%   \resumeSubHeadingListEnd
 
 %
 %--------PROGRAMMING SKILLS------------
