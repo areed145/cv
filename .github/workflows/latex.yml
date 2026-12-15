@@ -1,28 +1,58 @@
-name: Build LaTeX document
+name: Build CV
 
-on: [push]
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cv-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  build_latex:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - name: Set up Git repository
-        uses: actions/checkout@v2
-      - name: Compile LaTeX document
-        uses: xu-cheng/latex-action@v2
+      - uses: actions/checkout@v4
+
+      - name: Compile cv.tex
+        uses: xu-cheng/latex-action@v4
         with:
           root_file: cv.tex
-      - name: Upload a Build Artifact
-        uses: actions/upload-artifact@v2
-        with:
-          name: cv.pdf
-          path: cv.pdf
-      - name: Commit to the pull request
+
+      - name: Assemble site
         run: |
-          git config --global user.name 'latex builder'
-          git config --global user.email 'areed145@users.noreply.github.com'
-          git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/$GITHUB_REPOSITORY
-          git checkout $GITHUB_HEAD_REF
-          git add cv.pdf
-          git commit -am "build with LaTeX"
-          git push
+          mkdir -p _site
+          cp cv.pdf _site/cv.pdf
+          sed "s/BUILD_DATE/$(date -u '+%B %-d, %Y')/" site/index.html > _site/index.html
+
+      - name: Upload PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: cv
+          path: cv.pdf
+
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request' && !github.event.repository.private
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    # GitHub Pages on a free plan needs a public repo.
+    if: github.event_name != 'pull_request' && !github.event.repository.private
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
