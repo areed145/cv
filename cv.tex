@@ -13,7 +13,9 @@
 \usepackage[usenames,dvipsnames]{color}
 \usepackage{verbatim}
 \usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
+\usepackage{hyperref}
+\definecolor{linkblue}{rgb}{0,0.388,0.863}
+\hypersetup{colorlinks=true, urlcolor=linkblue, linkcolor=linkblue}
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
@@ -96,7 +98,7 @@
 
 %----------HEADING-----------------
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-  \textbf{\href{https://areed145.github.io/}{\Large Adam Reeder}} & Email : \href{mailto:areed145@gmail.com}{areed145@gmail.com}\\
+  \textbf{\href{https://areed145.github.io/}{\color{black}\Large Adam Reeder}} & Email : \href{mailto:areed145@gmail.com}{areed145@gmail.com}\\
   \href{https://areed145.github.io/}{areed145.github.io} & \ifdefined\cvphone Mobile : \cvphone\else GitHub : \href{https://github.com/areed145}{github.com/areed145}\fi \\
 \end{tabular*}
 
@@ -311,11 +313,11 @@
     \resumeSubItem{}
       {\textbf{\href{https://areed145.github.io/fuzer/}{fuzer}}: asset data fusion for oil \& gas. Entity resolution and a dated asset graph across SAP S/4, JDE, Maximo, PI / PI AF, Energy Components, P\&IDs and operator logs}
     \resumeSubItem{}
-      {\textbf{\href{https://github.com/areed145/coconut-barometer}{coconut-barometer}}: Flickr library manager that proposes titles, tags and albums with a vision LLM, plus weather station and APRS tracking pages}
+      {\textbf{\href{https://areed145.github.io/coconut-barometer/}{coconut-barometer}}: Flickr library manager that proposes titles, tags and albums with a vision LLM, plus weather station and APRS tracking pages}
     \resumeSubItem{}
       {\textbf{\href{https://areed145.github.io/homelab-public/}{homelab}}: two-house smart home and homelab on Proxmox, Home Assistant, InfluxDB, Grafana and Tailscale, with runbooks and an AI-written daily digest}
     \resumeSubItem{}
-      {\textbf{kk6gpv.net}: personal weather, APRS and IoT site built as Kubernetes microservices on MQTT and MongoDB, with a React front end}
+      {\textbf{\href{https://github.com/areed145/kk6gpv-archive}{kk6gpv.net}}: personal weather, APRS and IoT site built as Kubernetes microservices on MQTT and MongoDB, with a React front end}
   \resumeSubHeadingListEnd
 
 % --------SKILLS------------
