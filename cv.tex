@@ -74,6 +74,9 @@
 }
 
 \newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-5pt}}
+\newcommand{\resumeDatedItem}[2]{
+  \item\small{\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}#1 & #2 \\\end{tabular*}}\vspace{-5pt}
+}
 
 \renewcommand{\labelitemii}{$\circ$}
 
@@ -93,7 +96,7 @@
 
 %----------HEADING-----------------
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-  \textbf{\href{http://www.kk6gpv.net/}{\Large Adam Reeder}} & Email : \href{mailto:areed145@gmail.com}{areed145@gmail.com}\\
+  \textbf{\href{https://areed145.github.io/}{\Large Adam Reeder}} & Email : \href{mailto:areed145@gmail.com}{areed145@gmail.com}\\
   \href{https://areed145.github.io/}{areed145.github.io} & \ifdefined\cvphone Mobile : \cvphone\else GitHub : \href{https://github.com/areed145}{github.com/areed145}\fi \\
 \end{tabular*}
 
@@ -117,6 +120,12 @@
 
     \resumeSubSubheading
       {Optimization Workflow Engineer - IO Decision Support Center (Cabinda, Angola)}{Jan 2021 - Oct 2025}
+      \resumeItemListStart
+        \resumeItem{}
+          {Ran day-to-day operations of the integrated operations center for offshore Angola, covering monitoring, planning and logistics}
+        \resumeItem{}
+          {Owned the center's operating workflows and led production optimization}
+      \resumeItemListEnd
 
     \resumeSubSubheading
       {Data Scientist - Facilities \& Operations Support Center}{Jan 2020 - Jan 2021}
@@ -139,7 +148,7 @@
       \resumeItemListEnd
 
     \resumeSubSubheading
-      {Reservoir Engineer - Kern River Oil Field}{Jan 2017 - Jun 2018}
+      {Reservoir Engineer - Kern River Oil Field}{Jan 2018 - Jun 2018}
       \resumeItemListStart
         \resumeItem{}
           {Forecasted, matured 25-pattern, 159-well steamflood development project (\$27.2MM capital budget)}
@@ -196,15 +205,15 @@
       {Petroleum Engineer Intern}{Oct 2010 - Jul 2011}
       \resumeItemListStart
         \resumeItem{}
-          {Compile production and event logs for gas processing facilities}
+          {Compiled production and event logs for gas processing facilities}
         \resumeItem{}
-          {Research historical industry standards}
+          {Researched historical industry standards}
         \resumeItem{}
-          {Estimate permeability using fracture data to evaluate against regulatory criteria for tight well designation}
+          {Estimated permeability from fracture data to evaluate wells against regulatory criteria for tight well designation}
         \resumeItem{}
-          {Package new tight well designation applications for client to submit state regulators for tax credit}
+          {Packaged tight well designation applications for the client to submit to state regulators for tax credits}
         \resumeItem{}
-          {Used production data provided as legal evidence with historical weather data to create pipeline throughput model}
+          {Combined production data provided as legal evidence with historical weather data to build a pipeline throughput model}
       \resumeItemListEnd
 
     \resumeSubheading
@@ -310,23 +319,23 @@
      \textbf{Petroleum}{: heavy oil, shale gas, measurement,  decline curve analysis, economics, probabilistic analysis, project development, process improvement, petrophysics, proxy modeling}
      }
      \item{
-     \textbf{Computer Science}{: Python, JavaScript / React, Azure, Docker, Kubernetes, MongoDB, MQTT, LLM applications, data science, machine learning, software engineering, automation, Spotfire, OSI PI, GIS}
+     \textbf{Computer Science}{: Python, JavaScript / React, Postgres, MongoDB, Docker, Kubernetes, Azure, MQTT, OSI PI, LLM applications, entity resolution, data science, machine learning, software engineering, automation, GIS}
     }
  \resumeSubHeadingListEnd
 
 %-----------ACCOMPLISHMENTS------------
 \section{Accomplishments}
   \resumeSubHeadingListStart
-    \resumeSubItem{}
-      {Licensed Professional Engineer (Texas, California)	2014 – Present}
-    \resumeSubItem{}
-      {Chevron engineering recruiter and team lead (Cal Poly, UCSD, UT Austin, and Stanford)	2013 – Present}
-    \resumeSubItem{}
-      {Officer, Pi Epsilon Tau (Petroleum Eng. Honor Society)	2010 – 2011}
-    \resumeSubItem{}
-      {Vice President / Officer, Tejas Club	2007 – 2011}
-    \resumeSubItem{}
-      {Eagle Scout, Boy Scouts of America}
+    \resumeDatedItem
+      {Licensed Professional Engineer (Texas, California)}{2014 – Present}
+    \resumeDatedItem
+      {Chevron engineering recruiter and team lead (Cal Poly, UCSD, UT Austin, and Stanford)}{2013 – Present}
+    \resumeDatedItem
+      {Officer, Pi Epsilon Tau (Petroleum Eng. Honor Society)}{2010 – 2011}
+    \resumeDatedItem
+      {Vice President / Officer, Tejas Club}{2007 – 2011}
+    \resumeDatedItem
+      {Eagle Scout, Boy Scouts of America}{}
   \resumeSubHeadingListEnd
 
 %--------PERSONAL INTERESTS----------
@@ -337,7 +346,7 @@
     \resumeSubItem{}
       {Photography – Maintain personal photography website with 6K photos and 10K average views per day}
     \resumeSubItem{}
-      {Travel – visited or worked in 50 countries on 5 continents}
+      {Travel – visited or worked in 70 countries on 5 continents}
     \resumeSubItem{}
       {Fly-fishing, backpacking, playing guitar, scuba diving, amateur radio, programming projects}
   \resumeSubHeadingListEnd
