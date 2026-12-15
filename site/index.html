@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV · Adam Reeder</title>
+  <link rel="stylesheet" href="https://areed145.github.io/assets/theme.css">
+  <style>
+    .nav a svg { width: 15px; height: 15px; vertical-align: -2px; margin-right: 5px; fill: currentColor; }
+    .cv-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 28px 0 18px; }
+    .cv-head h1 { margin: 0; font-size: 28px; letter-spacing: -.02em; }
+    .cv-head p { margin: 4px 0 0; color: var(--cb-muted); font-size: 14px; }
+    .cv-frame { width: 100%; height: 82vh; border: 1px solid var(--cb-line); border-radius: var(--radius); background: var(--cb-card);
+      box-shadow: var(--cb-shadow); margin-bottom: 40px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="https://areed145.github.io/"><span class="brand-mark">AR</span>Adam Reeder</a>
+      <nav class="nav">
+        <a href="https://areed145.github.io/" title="All of areed145's projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg>All projects</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="cv-head">
+      <div>
+        <h1>CV</h1>
+        <p>Built from LaTeX on every change · last built BUILD_DATE</p>
+      </div>
+      <a class="btn primary" href="cv.pdf" download>Download PDF</a>
+    </div>
+    <object class="cv-frame" data="cv.pdf" type="application/pdf">
+      <p>Your browser can't show the PDF inline. <a href="cv.pdf">Open the CV</a>.</p>
+    </object>
+  </main>
+</body>
+</html>
